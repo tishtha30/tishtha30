@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Tishtha 👋
 
-<!--
-**tishtha30/tishtha30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc Data Science student at Coventry University with 5+ years of experience in cybersecurity and IT operations.
 
-Here are some ideas to get you started:
+## Interests
+- Data Science & Machine Learning  
+- Cybersecurity & Threat Detection  
+- Anomaly Detection  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Python | SQL | Machine Learning | SIEM | Data Analysis  
+
+## Current Work
+- Anomaly Detection in Large-Scale Log Data (Dissertation)  
+- Building ML and data analytics projects  
+
+## Contact
+tishtha18@outlook.com
