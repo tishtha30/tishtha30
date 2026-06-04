@@ -1,6 +1,6 @@
 # Hi, I'm Tishtha 👋
 
-MSc Data Science student at Coventry University with 5+ years of experience IT operations.
+MSc Data Science | Python • ML • Cybersecurity | Coventry University
 
 ## Interests
 - Data Science & Machine Learning  
@@ -16,3 +16,4 @@ Python | SQL | Machine Learning | SIEM | Data Analysis
 
 ## Contact
 tishtha18@outlook.com
+Location: Coventry, UK
