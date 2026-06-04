@@ -12,7 +12,8 @@ Python | SQL | Machine Learning | SIEM | Data Analysis
 
 ## Current Work
 - Anomaly Detection in Large-Scale Log Data (Dissertation)  
-- Building ML and data analytics projects  
+- Building ML and data analytics projects
+- https://www.upwork.com/freelancers/~015e6dcb92ffa91b72
 
 ## Contact
 tishtha18@outlook.com
